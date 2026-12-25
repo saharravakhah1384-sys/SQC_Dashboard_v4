@@ -1,0 +1,7 @@
+داشبورد SQC نسخه ۴
+اجرا (ویندوز):
+1) python -m venv .venv
+2) .venv\Scripts\activate
+3) pip install -r requirements.txt
+4) streamlit run app.py
+فایل اکسل باید کنار app.py و sqc_core.py باشد.
